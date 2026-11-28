@@ -110,7 +110,7 @@ window.PORTFOLIO = {
         { type: "numbers", theme: "ink",
           title: "The short version",
           items: [
-            { n: 121,  unit: "min",  label: "world-record drone flight time, through structural weight optimization" },
+            { n: 143,  unit: "min",  label: "world-record drone flight time, through structural weight optimization" },
             { n: 400,  unit: "km/h", label: "design speed of the jet UAV's composite airframe" },
             { n: 5400, unit: "m",    label: "altitude of the flight trials in Ladakh" },
             { n: 4,    unit: "platforms", label: "3D printers designed: FDM, pellet, food and bio" },
@@ -236,10 +236,10 @@ window.PORTFOLIO = {
       theme: "blue",
       learned: "learned: that I belong with things that fly",
       methods: ["Structural weight optimization", "Mass budgeting", "Mechanism design"],
-      result: "Watchdog's 121-minute world-record flight, plus 2 utility patents and 2 design rights.",
+      result: "Watchdog's 143-minute world-record flight, plus 2 utility patents and 2 design rights.",
       cover: { src: "img/ifpv-cover.jpg", alt: "A hexacopter drone standing in snow" },
       stats: [
-        { n: 121, label: "min, world-record flight time, Watchdog" },
+        { n: 143, label: "min, world-record flight time, Watchdog" },
         { n: 172, label: "mph, interceptor design target" },
         { text: "2+2", label: "utility patents + design rights" }
       ],
@@ -249,7 +249,7 @@ window.PORTFOLIO = {
           title: "What I worked on",
           intro: "Hover or tap a project to read more. Click to see the photo full size.",
           items: [
-            { src: "img/ifpv-watchdog.jpg",    name: "Watchdog",    text: "World-record flight time of 121 min. Holds a design right." },
+            { src: "img/ifpv-watchdog.jpg",    name: "Watchdog",    text: "World-record flight time of 143 min. Holds a design right." },
             { src: "img/ifpv-elevate.jpg",     name: "Elevate Z1",  text: "Surveillance drone for the Indian Army.", contain: true },
             { src: "img/ifpv-kamikaze.jpg",    name: "Kamikaze",    text: "Strike drone for the Indian Army, built for night missions." },
             { src: "img/ifpv-ai.jpg",          name: "AI drones",   text: "Fully autonomous, designed for level-4 autonomy and object tracking." },
@@ -507,7 +507,7 @@ window.PORTFOLIO = {
               question: "How light can a structure get before it stops being safe, and can I know that before I build it?",
               evidence: [
                 { chapter: "dbz",       text: "Topology optimization on structural printer parts" },
-                { chapter: "insidefpv", text: "A 121-minute world record through weight optimization and a strict mass budget" },
+                { chapter: "insidefpv", text: "A 143-minute world record through weight optimization and a strict mass budget" },
                 { chapter: "debrief",   text: "A metal-printed part I would now ask: could it have been machined?" }
               ],
               learn: "Finite element methods, topology and shape optimization, and design for manufacture." },
