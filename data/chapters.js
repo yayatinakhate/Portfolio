@@ -114,7 +114,7 @@ window.PORTFOLIO = {
             { n: 400,  unit: "km/h", label: "design speed of the jet UAV's composite airframe" },
             { n: 5400, unit: "m",    label: "altitude of the flight trials in Ladakh" },
             { n: 4,    unit: "platforms", label: "3D printers designed: FDM, pellet, food and bio" },
-            { text: "2 + 2", label: "utility patents and design registrations" },
+            { text: "3 + 2", label: "utility patents and design registrations" },
             { text: "Top 10", label: "SAE Aero Design USA, as Design & Modelling Head" }
           ] }
       ]
@@ -236,12 +236,12 @@ window.PORTFOLIO = {
       theme: "blue",
       learned: "learned: that I belong with things that fly",
       methods: ["Structural weight optimization", "Mass budgeting", "Mechanism design"],
-      result: "Watchdog's 143-minute world-record flight, plus 2 utility patents and 2 design rights.",
+      result: "Watchdog's 143-minute world-record flight, plus 3 utility patents and 2 design rights.",
       cover: { src: "img/ifpv-cover.jpg", alt: "A hexacopter drone standing in snow" },
       stats: [
         { n: 143, label: "min, world-record flight time, Watchdog" },
         { n: 172, label: "mph, interceptor design target" },
-        { text: "2+2", label: "utility patents + design rights" }
+        { text: "3+2", label: "utility patents + design rights" }
       ],
       quote: "Finally building the things I fly.",
       blocks: [
